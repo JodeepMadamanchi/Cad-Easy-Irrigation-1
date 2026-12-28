@@ -1,0 +1,6 @@
+{
+  "name": "JalRekha Irrigation CAD & BOQ Designer",
+  "description": "Precision 2D & 3D irrigation layout, hydraulic balancing, and bill of quantities designer in English and Telugu with zero-assumption validation, satellite overlay, sketch digitizer, and DXF/PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
